@@ -15,7 +15,7 @@
 ![Превью дашборда](./Скриншоты/dashboard.png)
 [![Открыть дашборд](https://img.shields.io/badge/Yandex%20DataLens-Открыть%20дашборд-blue?logo=yandex)](https://datalens.yandex/8jzx7tdhi4wer?_share_link=public)
 ## Структура проекта
-- `data/raw/` — исходные файлы, предоставленные наставником (JSON, CSV).
+- `data/raw/` — исходные файлы, предоставленные заказчиком (JSON, CSV).
 - `data/prepared/` — подготовленные витрины данных (`resort_features.csv`, `resort_scores.csv`, `resort_scores_v2.csv`).
 - `src/` — исходный код:
   - `prepare_data.py` — сборка и очистка данных (JOIN).
