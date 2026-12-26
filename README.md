@@ -12,7 +12,7 @@
 ## 🚀 Интерактивный дашборд
 
 **[Открыть дашборд в Yandex DataLens](https://datalens.yandex/8jzx7tdhi4wer?_share_link=public)**
-
+![Превью дашборда](./Скриншоты/dashboard.png)
 [![Открыть дашборд](https://img.shields.io/badge/Yandex%20DataLens-Открыть%20дашборд-blue?logo=yandex)](https://datalens.yandex/8jzx7tdhi4wer?_share_link=public)
 ## Структура проекта
 - `data/raw/` — исходные файлы, предоставленные наставником (JSON, CSV).
