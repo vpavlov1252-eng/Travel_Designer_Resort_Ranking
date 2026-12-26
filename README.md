@@ -9,7 +9,11 @@
 
 ## Ссылки
 * **Интерактивный дашборд в Yandex DataLens:** Собран в DataLens. Скриншоты всех экранов приложены в папке Скриншоты.
+## 🚀 Интерактивный дашборд
 
+**[Открыть дашборд в Yandex DataLens](https://datalens.yandex/8jzx7tdhi4wer?_share_link=public)**
+
+[![Открыть дашборд](https://img.shields.io/badge/Yandex%20DataLens-Открыть%20дашборд-blue?logo=yandex)](https://datalens.yandex/8jzx7tdhi4wer?_share_link=public)
 ## Структура проекта
 - `data/raw/` — исходные файлы, предоставленные наставником (JSON, CSV).
 - `data/prepared/` — подготовленные витрины данных (`resort_features.csv`, `resort_scores.csv`, `resort_scores_v2.csv`).
